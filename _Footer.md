@@ -1,0 +1,1 @@
+![](https://github.com/frep/firefly/blob/master/pictures/foot_logo.png)
